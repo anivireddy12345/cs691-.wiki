@@ -1,12 +1,17 @@
                        **Covid-19 Safety Protocol tracker using object detection model**
 Team Members;
 
-Saisindhu Jammula 
-Anil Babu Tota
-SaiNikhil Reddy Thamma 
-Anivi Reddy Yarabolu
-Bharadwaja Vemulapally
-Sahith Chowdary Narukulla
+Saisindhu Jammula,
+ 
+Anil Babu Tota,
+
+SaiNikhil Reddy Thamma,
+
+Anivi Reddy Yarabolu,
+
+Bharadwaja Vemulapally,
+
+Sahith Chowdary Narukulla.
 
  
 Project Description;
@@ -19,10 +24,17 @@ They areFace mask detector, social distancing detector and people tracker.
 Tools Used
 
 Python
+
 Spring
+
 React JS
+
 Machine Learning
+
 Artificial Intelligence
+
 Internet Of Things
+
 YOLO Object Detection Algorithm
-MongoDB
+
+MongoDB.
